@@ -1,0 +1,47 @@
+.mainBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 5rem;
+  background: linear-gradient(90deg,  #3b1a3f, #2a0d26, #1E2A3A);
+  color: #F8F9FA;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  height: 10vh;
+  width: 100vw;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #D4AF37;
+  transition: color 0.3s ease;
+  margin-left: 20px;
+}
+
+.logo:hover {
+  color: #F8F9FA;
+}
+
+.navlist {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.navlist li {
+  font-size: 1.1rem;
+  cursor: pointer;
+  position: relative;
+  padding: 0.3rem 0.5rem;
+  transition: color 0.3s ease, background-color 0.3s ease;
+  color: #F8F9FA;
+}
+
+.navlist li:hover {
+  color: #D4AF37;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}

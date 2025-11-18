@@ -1,0 +1,54 @@
+.formdiv {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.formdiv h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.formdiv label {
+  display: block;
+  margin-bottom: 8px;
+  color: black;
+  font-weight: 700;
+}
+
+.formdiv input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.formdiv input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.formdiv button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.formdiv button:hover {
+  background-color: #0056b3;
+}
